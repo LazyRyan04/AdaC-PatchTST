@@ -6,3 +6,5 @@ AdaC-PatchTST is a modification of PatchTST. It utilizes PatchTST's channel inde
 
 The dataset can be found at: https://drive.google.com/drive/folders/1ZOYpTUa82_jCcxIdTmyr0LXQfvaM9vIy
 This dataset was used for PatchTST and was originally used for AutoFormer.
+
+How to train the model:
