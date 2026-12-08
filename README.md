@@ -8,7 +8,7 @@ The dataset can be found at the shared Google Drive folder: [Autoformer](https:/
 This dataset was used for PatchTST and was originally used for AutoFormer.
 
 How to train the model:
-1) Download the files here and the dataset from the Google Drive link (provided above).
+1) Download the files in the GitHub repo and the dataset from the Google Drive link (provided above). From the Google Drive link, the datasets inside the folders _electricity_, _illness_, _traffic_, _weather_, and _Ett-small_ can be downloaded and used with this model.
 2) Go to the folder _Adac-PatchTST/PatchTST_supervised_ (the directory was downloaded from here). The rest of the instructions are written such that the current working directory is _Adac-PatchTST/PatchTST_supervised_.
 3) Install the requirements using ```pip install requirements.txt```
 4) Create a folder _./dataset_ and put the _.csv_ files downloaded from the Google Drive Link in the directory.
