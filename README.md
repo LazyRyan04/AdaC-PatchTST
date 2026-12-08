@@ -13,5 +13,6 @@ How to train the model:
 3) Install the requirements using ```pip install requirements.txt```
 4) Create a folder _./dataset_ and put the _.csv_ files downloaded from the Google Drive Link in the directory.
 5) Training scripts are in the _./scripts_ folder. The script files (_.sh_) also contain the hyperparameters such as batch size, patch length, and stride.
-6) To train the model: 'sh ./scripts/PatchTST/<dataset_name>.sh'  example: I want to train the model using the ETTh1 dataset ```sh ./scripts/PatchTST/etth1.sh```
+6) To train the model: ```sh ./scripts/PatchTST/<dataset_name>.sh```  
+   for example: I want to train the model using the ETTh1 dataset ```sh ./scripts/PatchTST/etth1.sh```
 7) To change the number of layers and the number of attention heads of the cross-channel Transformer encoder, you can modify these hyperparameters in the file _./layers/PatchTST_backbone.py_ .
